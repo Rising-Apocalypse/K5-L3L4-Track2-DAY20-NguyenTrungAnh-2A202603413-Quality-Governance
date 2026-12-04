@@ -1,0 +1,16 @@
+{
+  "status": "ERROR",
+  "python": "3.12.16",
+  "versions": {
+    "duckdb": "2.0.1",
+    "PyYAML": "6.0.3",
+    "jsonschema": "4.26.0",
+    "pytest": "8.4.2",
+    "pytest-timeout": "2.4.0"
+  },
+  "errors": [
+    "Cổng 127.0.0.1:29201 đang bận",
+    "Cổng 127.0.0.1:29202 đang bận",
+    "Cổng 127.0.0.1:29203 đang bận"
+  ]
+}
